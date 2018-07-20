@@ -8,6 +8,6 @@ If any comment or more information to add/correct, please use https://github.com
 | Win10 | Edge | Ok |  | |
 | Win7 /Win10 | Chrome | Ok |  | |
 | Win7 | Opera | Ok |  | |
-| Win7 | Firefox| Ok | Some group controls are show in column instread of row | Fix expected |
+| Win7 | Firefox| Ok | | |
 | Android | Chrome | Ok |  | |
 | OSX | Safari 11.1.2 2018 | Ok | | |
