@@ -4,6 +4,7 @@ To be able to generate file from sources you need to install nodejs, gulp and so
 3 - Then go the repository ESP3D-webUI and install gulp and all necessary addons:  
 ```
 npm install --global gulp-cli
+npm install --save-dev gulp
 npm install --save-dev gulp-jshint
 npm install --save-dev jshint
 npm install --save-dev gulp-if
