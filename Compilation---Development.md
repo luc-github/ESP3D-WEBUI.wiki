@@ -48,5 +48,13 @@ E:\github\ESP3D-WEBUI>gulp package
 [15:17:16] Finished 'package' after 2.61 s
 ``` 
 If no issue, a file called index.html.gz will be generated at the root of repository, so you just need to upload it to ESP3D.    
+In default uploader :
+![](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/docs/images/ESP3D-UPLOAD2.png)   
+
+Or in filesystem uploader
+![](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/docs/images/ESP3D-UPLOAD1a.png)   
+
+
+![](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/docs/images/ESP3D-UPLOAD1b.png)   
 
    
