@@ -1,5 +1,5 @@
 For special char specific to the language like : &iexcl; &iacute; &aacute; &oacute;  
-please refere to : https://www.degraeve.com/reference/specialcharacters.php    
+please refere to : https://www.degraeve.com/reference/specialcharacters.php and https://pl.wikipedia.org/wiki/Kodowanie_polskich_znak%C3%B3w
 Language currently supported are:    
 English : 100% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/en.js)    
 French : 70% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/fr.js)    
