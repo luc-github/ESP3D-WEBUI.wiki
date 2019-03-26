@@ -8,6 +8,9 @@ German : 70% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1
 Italian : 70% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/it.js)    
 Spanish : 70% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/es.js)    
 Polish : 100% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/pl.js)  
+Russian: ~90% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/ru.js)   
+Ukrainian: ~90% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/uk.js)   
+
  * Translate the right side only if necessary
  * Submit Issue or PR with modified file
 
