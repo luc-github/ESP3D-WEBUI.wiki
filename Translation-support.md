@@ -10,8 +10,12 @@ Spanish : 72% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.
 Polish : 87% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/pl.js)  
 Russian: 87% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/ru.js)   
 Ukrainian: 87% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/uk.js)   
+Portuguese-Br: 97% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/ptbr.js) 
+
+It is hard to be 100% as there are always some new code that bring new words. But step by step all will be fine ^_^
 
  * Translate the right side only if necessary
+ * Check language.tpl if any update
  * Submit Issue or PR with modified file
 
 Note: English is the reference but it can be adjusted if necessary, just add the corresponding reference to the english file.
