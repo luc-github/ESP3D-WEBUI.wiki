@@ -1,5 +1,5 @@
 To be able to generate file from sources you need to install nodejs, gulp and some addons.    
-1 - Install current [nodejs LTS](https://nodejs.org/en/download/)   (v10.14.0)    
+1 - Install current [nodejs LTS](https://nodejs.org/en/download/)   (v10.15.3)    
 2 - Install gulp-cli globaly `npm install --global gulp-cli`   
 3 - Install gulp globaly `npm install --global gulp@4.0.0`   
 4 - Install all addons `npm install`  
