@@ -57,4 +57,10 @@ Or in filesystem uploader
 
 ![](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/docs/images/ESP3D-UPLOAD1b.png)   
 
-   
+by default is build a multilanguage file, if file is too big for your flash you can build with only one additional language:
+`gulp package --lang en` will only build english
+`gulp package --lang fr` will only build french + english
+`gulp package --lang es` will only build spanish + english
+`gulp package --lang it` will only build italian + english
+`gulp package --lang de` will only build german + english
+etc...
