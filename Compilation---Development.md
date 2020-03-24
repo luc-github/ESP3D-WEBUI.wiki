@@ -16,7 +16,7 @@ E:\github\ESP3D-WEBUI>gulp -v
 E:\github\ESP3D-WEBUI>npm -v
 6.4.1
 ```
-4 - Do the code modification you want, then launch `gulp package`.   
+5 - Do the code modification you want, then launch `gulp package`.   
 ```
 E:\github\ESP3D-WEBUI>gulp package
 [15:17:13] Using gulpfile E:\github\ESP3D-WEBUI\gulpfile.js
