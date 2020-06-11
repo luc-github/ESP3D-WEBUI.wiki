@@ -5,6 +5,7 @@ Language currently supported are:
 English : 100% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/en.js)    
 French : 72% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/fr.js)    
 German : 72% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/de.js)    
+Hungarian: 99% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/hu.js)  
 Italian : 72% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/it.js)    
 Spanish : 72% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/es.js)    
 Polish : 87% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/pl.js)  
