@@ -16,7 +16,7 @@ Chinese (simplified): 99% [Here](https://raw.githubusercontent.com/luc-github/ES
 Turkish: 97% [Here](https://raw.githubusercontent.com/luc-github/ESP3D-WEBUI/2.1/www/js/language/tr.js)  
  
 It is hard to be 100% as there are always some new code that bring new words, and some miss in UI...   
-But step by step, all will be fine thank you for everyone hepl and support ^_^
+But step by step, all will be fine, thank you everyone for your help and support ^_^
 
  * Translate the right side only if necessary
  * Check language.tpl if any update
