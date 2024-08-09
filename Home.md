@@ -1,1 +1,1 @@
-ESP3D-WEBUI Wiki moved to http://esp3d.io/esp3d-webui
+ESP3D-WEBUI Wiki moved to https://esp3d.io/ESP3D-WebUI/
